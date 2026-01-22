@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"0e30203bb415996d","type":"file","file":"Røntgen stråling.md","x":-220,"y":-220,"width":400,"height":400},
+		{"id":"7414205b8c75de23","x":-220,"y":-880,"width":400,"height":400,"type":"file","file":"electromagnetic waves.md"},
+		{"id":"e16c9e5eafb8689c","type":"file","file":"Absorption.md","x":-120,"y":400,"width":400,"height":400},
+		{"id":"fec67586e66ab908","type":"file","file":"X-ray interactions.md","x":-720,"y":400,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"b9254596f8db4809","fromNode":"7414205b8c75de23","fromSide":"bottom","toNode":"0e30203bb415996d","toSide":"top"},
+		{"id":"2672d7a85f896041","fromNode":"0e30203bb415996d","fromSide":"bottom","toNode":"fec67586e66ab908","toSide":"top"},
+		{"id":"a3d4739d65361d2c","fromNode":"fec67586e66ab908","fromSide":"right","toNode":"e16c9e5eafb8689c","toSide":"left"},
+		{"id":"4b2d75f3cb8c7797","fromNode":"0e30203bb415996d","fromSide":"bottom","toNode":"e16c9e5eafb8689c","toSide":"top"}
+	]
+}

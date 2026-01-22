@@ -1,0 +1,5 @@
+The notebooks within this folder use the packages from the conda envoirnment:
+firstenv
+
+This at the moment contains:
+numpy, sympy, dtumathtools

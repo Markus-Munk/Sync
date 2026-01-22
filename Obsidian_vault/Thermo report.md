@@ -1,0 +1,2 @@
+
+![[Thermo report 2025-04-06 17.24.29.excalidraw]]

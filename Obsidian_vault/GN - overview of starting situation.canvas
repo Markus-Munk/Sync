@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"5106a0d010143a1d","type":"text","text":"# Timeline","x":-125,"y":-30,"width":250,"height":60},
+		{"id":"fabddf2a85ef231c","type":"text","text":"* Outside coating was changed to comply with Pfas regulations\n* A spike in return units was observed\n* Earwax was observed inside the hearing aids\n* This earwax erodes the solderings of the electronics, breaking units \n* Earwax enters via microphone filter\n\nCurrent problem: **How to avoid earwax entering the microphone filter?**","x":-292,"y":80,"width":585,"height":220},
+		{"id":"b26d59511a7266af","type":"text","text":"- **Contact angles for different artificial sebum's**\n\t- Hydrophobic $\\to$ oliophobic? (No)\n- **attempts to investigate dynamic contact angles**\n\t- Control sebum transport\n- **Sebum caused erosion of inside coating**\n\t- Why damage (The sebum destroyed the soldering (no coating), but no sizable effect upon the inside coating)\n- **earwax infiltration of different filter designs**\n\t- Can it be stopped with filter design? (No with tested designs)\n- **erosion of outside coating caused by sebum**\n\t- Does the earwax erode the coating and therefore allow the filter to permit earwax? \n- **Multi coating** \n\t- can multiple coats help? (Fuck no, much worse effects)\n- **Impact of washing coating with IPA (dissolves earwax)**\n\t- Can IPA be used to remove sebum (yes) to avoid it entering the filter (maybe)\n\t- Does this effect the properties of the coating i.e. changing the chemical structure and olio/hydro-phobic","x":460,"y":80,"width":613,"height":660},
+		{"id":"31e5f9466a37b658","type":"text","text":"- **Expanded test of IPA effects**\n\t- Drowning in bath of alcohol to investigate if any chemical reaction\n- **Dynamic contact angles**\n\t- Investigate if Wenzel- or Cassie baxter state of hydro/oliophobic\n\t- Incline test\n\n\t\n","x":1104,"y":80,"width":613,"height":380},
+		{"id":"b697c49d6b839c51","type":"text","text":"# Completed Investegations","x":597,"y":-30,"width":340,"height":60},
+		{"id":"fa70692e707ffaa4","type":"text","text":"# Future investigations / hypotheses","x":1191,"y":-30,"width":440,"height":60}
+	],
+	"edges":[
+		{"id":"5120459c92882fb0","fromNode":"5106a0d010143a1d","fromSide":"bottom","toNode":"fabddf2a85ef231c","toSide":"top"},
+		{"id":"5e8fa47eaf505253","fromNode":"fa70692e707ffaa4","fromSide":"bottom","toNode":"31e5f9466a37b658","toSide":"top"},
+		{"id":"380ee93ca501d30a","fromNode":"b697c49d6b839c51","fromSide":"bottom","toNode":"b26d59511a7266af","toSide":"top"}
+	]
+}

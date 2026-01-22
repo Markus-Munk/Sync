@@ -1,0 +1,2 @@
+### Definition
+An uncertainty for a number: $y\pm \delta y$ is dependent upon another number with an uncertainty $x\pm \delta x$ if the number has been derived from the other, i.e. $f(x)=y$, where $f$ is any mathematical operation.

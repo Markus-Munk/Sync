@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"ea3e4c5a984d590f","x":-240,"y":-1040,"width":400,"height":400,"type":"file","file":"electromagnetic spectrum.md"},
+		{"id":"839535c3e86a51f1","x":200,"y":-1040,"width":400,"height":400,"type":"file","file":"electromagnetic waves.md"},
+		{"id":"8a7908854a084869","x":0,"y":-520,"width":400,"height":400,"type":"file","file":"Røntgen stråling.md"},
+		{"id":"f1445dc172c9bcb8","x":320,"y":280,"width":400,"height":400,"type":"file","file":"X-ray tube.md"}
+	],
+	"edges":[
+		{"id":"c79487a50fa463b8","fromNode":"ea3e4c5a984d590f","fromSide":"bottom","toNode":"8a7908854a084869","toSide":"top"},
+		{"id":"6bf9772b6cac12d7","fromNode":"839535c3e86a51f1","fromSide":"bottom","toNode":"8a7908854a084869","toSide":"top"},
+		{"id":"bd756324d0b7641c","fromNode":"8a7908854a084869","fromSide":"bottom","toNode":"f1445dc172c9bcb8","toSide":"top"}
+	]
+}

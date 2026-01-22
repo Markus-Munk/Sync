@@ -1,0 +1,2 @@
+A trajectory a [[satellite]] can take, wherein its relative position over eath remains constant i.e. the orbit takes precisly the same amount of time as the rotation of the eath.
+The height for the earth is constant and is ca. 36000 km

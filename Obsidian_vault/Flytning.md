@@ -1,0 +1,25 @@
+### Hierarkisk liste
+- [ ] Indflytningssyn
+	- [x] Spørg far on han vil med
+	- [ ] Betaling af husleje gennem Betalingsservice
+		- [ ] Ring til Mathildes bank og få nulstillet Pin kode samt, setup betalingsservice
+	- [ ] tag billeder 
+	- [ ] Find ud af hvordan tidslinjen kommer til at være
+- [ ] Vand
+- [ ] Seng
+	- [x] Aftal dato< med [[Dan Løwe]]
+	- [ ] byg stel
+	- [ ] køb kasser
+- [ ] Varme
+- [ ] El
+- [ ] Wifi
+- [ ] Rengøring
+	- [x] Støvsugning
+	- [ ] Toiletrengøring
+	- [ ] Vinduespuds
+	- [ ] Opvask
+- [ ] Parkering til MC
+	- [x] Find email til kontakt
+	- [x] Skriv til Email og få en pris
+	- [ ] Beslut om MC-parkering er realistisk
+- [ ] Cykelparkering

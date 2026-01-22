@@ -1,0 +1,16 @@
+{
+  "livePreview": false,
+  "showLineNumber": true,
+  "defaultViewMode": "preview",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "alwaysUpdateLinks": true,
+  "vimMode": false,
+  "spellcheck": true,
+  "focusNewTab": false
+}

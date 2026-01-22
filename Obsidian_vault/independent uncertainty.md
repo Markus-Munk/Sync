@@ -1,0 +1,2 @@
+### Definition
+Two numbers with uncertainties are independent if their associated uncertainties aren't derived from one another but from some third and fourth numbers, or from a separate measurement.  

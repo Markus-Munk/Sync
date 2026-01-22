@@ -1,0 +1,2 @@
+Using [[Integration]] over multiple variables
+The basic thought is much like partial differentiation where the remaining variables are treated as constants, and one integrates for one variable at a time.
